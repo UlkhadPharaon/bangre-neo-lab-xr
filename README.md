@@ -1,18 +1,34 @@
 # Bangré Néo Lab
 
-**An Android XR science lab built in Burkina Faso.** Predict what will happen to a red blood cell, test it at a virtual bench, then explain what changed. Explore in French or English using a phone, with optional gaze and hand controls.
+**I built a VR science lab with 6DoF and real-time hand tracking on a mid-range Android phone.**
 
-[Download V1](https://github.com/UlkhadPharaon/bangre-neo-lab-xr/releases/tag/v1.0.0) · [Try Discovery QA](https://github.com/UlkhadPharaon/bangre-neo-lab-xr/releases/tag/discovery-v1.5.1-qa) · [Guide en français](docs/fr.md) · [Build from source](docs/build.md)
+On my TECNO SPARK 40 Pro+, I can lean over the bench, reach for a test tube, pinch it between my fingers and turn my wrist to pour. I knew the movement felt right when I caught myself watching the liquid change colour instead of checking where my virtual fingers were.
 
-![Inside the V1 lab at sunset, with a brass microscope, a DNA helix, a rack of solutions and the virtual instructor](docs/media/courtyard.jpg)
+[![Phone capture showing the tracked hand moving towards the tubes as the view moves closer to the bench](docs/media/hand-tracking.gif)](docs/media/osmosis.mp4)
 
-## Watch the lab in use
+*Five seconds from V1. As I lean in, watch the gap between the tubes and the back wall. The green overlay follows my fingers.*
 
-Two silent phone recordings with French controls. Select a thumbnail to open the MP4. GitHub may offer a download.
+[Try 6DoF + hands · Discovery QA](https://github.com/UlkhadPharaon/bangre-neo-lab-xr/releases/tag/discovery-v1.5.1-qa) · [Download V1](https://github.com/UlkhadPharaon/bangre-neo-lab-xr/releases/tag/v1.0.0) · [Guide en français](docs/fr.md) · [Build from source](docs/build.md)
+
+## What made this hard
+
+The rear camera has two jobs. ARCore needs a clear view of the room to track where I am. The hand detector needs my fingers close enough to see a pinch. When I reach for a tube, my hand can cover the very features the phone uses to keep the bench in place.
+
+I had to keep three things working together on the phone.
+
+- **Move around the bench.** [Camera tracking](Discovery/Assets/NeoXR/Diagnostics/ProviderBench.cs) checks that position and rotation are current. Turn your head, then lean sideways. With six degrees of freedom, you can look past one tube to see the next.
+- **Keep the grip steady.** [Hand inference](Discovery/Assets/NeoXR/Diagnostics/DualHandInference.cs) runs on the device. [SpatialHands](Discovery/Assets/NeoXR/Diagnostics/SpatialHands.cs) smooths small movements and responds faster to a deliberate reach. A repeated camera frame can’t trigger a second grab.
+- **Make a wrist turn matter.** [Workshop](Discovery/Assets/NeoXR/Diagnostics/Workshop.cs) maps the lift and wrist angle onto a guided path. [ChemistryTank](Discovery/Assets/NeoXR/Diagnostics/ChemistryTank.cs) checks the position of the tube’s lip and the tilt before liquid flows.
+
+## Watch both experiments
+
+Select either phone recording to open the silent MP4. Both demos use French controls.
 
 | [![A tracked hand reaches for a test tube in the osmosis lesson](docs/media/osmosis.jpg)](docs/media/osmosis.mp4) | [![A pinch positions a test tube over the indicator](docs/media/chemistry.jpg)](docs/media/chemistry.mp4) |
 | :--- | :--- |
 | **[V1 · Osmosis · 2:21](docs/media/osmosis.mp4)** — Watch the learner select a solution, move a tube and see the cell change shape. | **[Discovery · Chemistry · 1:55](docs/media/chemistry.mp4)** — Watch the hand overlay, tracking recovery and colour change as liquid enters the beaker. |
+
+![The virtual lab with a microscope, DNA helix, test tubes and instructor](docs/media/courtyard.jpg)
 
 ## Choose an edition
 
@@ -25,9 +41,18 @@ Two silent phone recordings with French controls. Select a thumbnail to open the
 
 The two apps install side by side and save progress separately. Discovery uses an Android debug signature for testing. V1 is the signed review build.
 
-## Try a lesson
+## Install on Android
 
 Use a 64-bit ARM Android phone running Android 8 or later. Download the APK from the release page, verify its [SHA-256 checksum](docs/build.md#verify-a-download), then open the APK on the phone. Allow installation from that source if Android prompts you. Hold the phone in landscape.
+
+## Try 6DoF + hands in Discovery
+
+1. On an ARCore-compatible device, open **Settings → 6DOF + hands → Apply and test**. Grant camera access. Enable **Headset** for the split stereo view.
+2. Keep your hands out of view. Move the phone slowly sideways facing a well-lit, textured surface. Wait for the three-second countdown.
+3. Hold an open palm about 30–45 cm from the rear camera. Point at the target, pinch and release. If tracking drops, move your hand aside to let the camera see the room again.
+4. In **Colour chemistry**, watch the first pour, then select **My turn**. For a two-hand demo, open **Explore** in a biology lesson, pinch with both hands and move them apart to enlarge the specimen.
+
+## Try the science lessons
 
 **V1** · Choose **Sans caméra → Commencer → Entrer sans les mains**. Predict the direction of water flow before changing the solution. Compare the red cell across all three baths. Which solution causes it to shrink?
 
@@ -35,7 +60,7 @@ Use a 64-bit ARM Android phone running Android 8 or later. Download the APK from
 | --- | --- |
 | **Osmosis** · Follow water across the membrane. | **Cell structure** · Find the nucleus and mitochondria. |
 
-**Discovery** · Choose **English → Skip**, open the fourth lesson and watch the first pour. Select **My turn**, drag the tube up and right, or use **Pour**. Compare the indicator after adding water, vinegar and baking soda. The colours illustrate acidity qualitatively.
+**Discovery** · Choose **English → Skip**, open the fourth lesson and watch the first pour. Select **My turn**, pinch the tube, lift it up and right, then turn your wrist. **Pour** runs the assisted movement. Compare the indicator after adding water, vinegar and baking soda. The colours illustrate acidity qualitatively.
 
 | ![Onion cell with the inner contents pulled away from the wall](docs/media/onion.jpg) | ![A particle enclosed inside a translucent cell](docs/media/exchange.jpg) | ![A tube pours bicarbonate into a pink solution](docs/media/indicator.jpg) |
 | --- | --- | --- |
@@ -45,11 +70,8 @@ Use a 64-bit ARM Android phone running Android 8 or later. Download the APK from
 
 V1 stores progress and lesson events locally, including attempts, responses and timestamps. Camera modes use on-device hand models. You can start the touch demo with camera access disabled.
 
-## Explore the XR implementation
+## Inside the Unity projects
 
-Try touch first. For hand input in Discovery, open **Settings → 6DOF + hands → Apply and test**. Grant camera access, point the rear camera at a well-lit textured surface and wait for the countdown. Bring an open palm into view, point and pinch. If tracking drops, move your hand aside so the camera can see the room. Gaze and touch offer fallback controls. Positional tracking also depends on ARCore support.
-
-- [Hand inference](Discovery/Assets/NeoXR/Diagnostics/DualHandInference.cs) and [spatial hands](Discovery/Assets/NeoXR/Diagnostics/SpatialHands.cs) connect camera input to interaction.
 - [Discovery](Discovery/Assets/NeoXR/Diagnostics/Discovery.cs) handles language, lessons and exploration. [ChemistryTank](Discovery/Assets/NeoXR/Diagnostics/ChemistryTank.cs) controls the pouring activity.
 - [V1 course logic](V1/Assets/NeoXR/Diagnostics/LabCourse.cs) and [French lesson data](V1/Assets/Resources/VieCellulaire.json) connect experiments to assessment.
 
@@ -57,7 +79,7 @@ The [archived Unity runs](docs/tests.md) passed **135/135 V1** and **62/62 Disco
 
 ## About the project
 
-I built Bangré Néo Lab through TKS Innovate to give students a way to practise science experiments when access to a physical lab is limited. I’m especially interested in [feedback](https://github.com/UlkhadPharaon/bangre-neo-lab-xr/issues/new) on where a gesture becomes difficult, which visual cues help explain the science, and how the lab performs on other phones.
+I built Bangré Néo Lab through TKS Innovate to give students a way to practise science experiments when access to a physical lab is limited. I’d love [feedback](https://github.com/UlkhadPharaon/bangre-neo-lab-xr/issues/new) from XR developers and educators. When you lean in and pinch, does the tube stay where you expect it to? Include your phone model and the first moment the interaction feels awkward.
 
 **Ulkhad** · Burkina Faso · [GitHub](https://github.com/UlkhadPharaon)
 
