@@ -1,0 +1,1 @@
+BlazeHand ONNX models: Unity conversion of Google MediaPipe hand models, https://huggingface.co/unity/inference-engine-blaze-hand (Apache-2.0; see LICENSE.txt). Inference, geometry, palm decoding, pinch and sampling helpers from Bangre Neo Lab Rev3 a69e9e3, derived from https://github.com/brenpoly/CardboardXR. NeoXR uses its own AR Foundation camera and scheduling integration.

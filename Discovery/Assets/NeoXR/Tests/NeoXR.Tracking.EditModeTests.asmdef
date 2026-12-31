@@ -1,0 +1,7 @@
+{
+    "name": "NeoXR.Tracking.EditModeTests",
+    "rootNamespace": "NeoXR.Tracking.Tests",
+    "references": ["NeoXR.Tracking", "NeoXR.Diagnostics", "Unity.InferenceEngine", "Unity.Collections", "Unity.InputSystem", "UnityEngine.UI"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

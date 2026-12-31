@@ -1,0 +1,5 @@
+Bangré Néo Lab 0.3.8 • révision 15
+56 séquences de narration en français générées avec Sound de ChatGPT à partir de textes pédagogiques du projet. Lecture locale sans service distant.
+Sources scientifiques et pédagogiques
+Écoles au Burkina, Quelques aspects de la vie cellulaire https://youtube.com/playlist?list=PLODyIFBfIFMeQvmrg29k2UaBChQkiNMov
+OpenStax, Biology 2e, chapitres 5, 10 et 15 https://openstax.org/details/books/biology-2e

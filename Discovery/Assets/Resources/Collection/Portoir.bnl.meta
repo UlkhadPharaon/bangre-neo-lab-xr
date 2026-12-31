@@ -1,0 +1,5 @@
+fileFormatVersion: 2
+guid: 5de57b2730ba5d2abf993c0026e52953
+ScriptedImporter:
+  serializedVersion: 2
+  script: {fileID: 11500000, guid: c55421cf2bd64f289245ed2449f621ff, type: 3}

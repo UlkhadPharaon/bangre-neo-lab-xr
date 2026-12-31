@@ -1,0 +1,10 @@
+* -text
+*.cs diff=csharp
+*.md text eol=lf
+*.mp4 binary
+*.bytes binary
+*.onnx binary
+*.so binary
+*.wav binary
+*.png binary
+*.jpg binary

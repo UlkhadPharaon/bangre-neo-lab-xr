@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 02169cbb02884d51bbc59b5007d57295
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 20
+  includeFontData: 1
+  characterSpacing: 0
+  characterPadding: 1
+  fontRenderingMode: 0
+  useLegacyBoundsCalculation: 0

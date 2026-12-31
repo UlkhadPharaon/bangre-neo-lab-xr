@@ -1,0 +1,1124 @@
+{
+  "lessons": [
+    {
+      "inquiry": {
+        "foundation": "Un globule rouge est une cellule. Sa membrane laisse passer l’eau. Ici le sel reste de chaque côté. g/L indique la masse dissoute par litre.",
+        "question": "Une poche laisse passer l’eau seule. Même soluté, 10 g/L dedans et 8 dehors, pressions égales. Quel bilan initial ?",
+        "options": [
+          "Sortie nette",
+          "Entrée nette",
+          "Aucun flux net"
+        ],
+        "key": 1,
+        "reason": "À pression égale, l’eau va en bilan vers le côté le plus concentré en particules retenues. Le même bain peut changer de rôle.",
+        "explain": "Pourquoi une cellule peut-elle gonfler sans absorber de sel ?"
+      },
+      "title": "Hématie et osmose",
+      "goal": "Prédire le flux net d’eau dans un globule rouge.",
+      "intro": "Imagine une goutte de sang. Ces petits disques rouges, ce sont des hématies. Leur enveloppe, la membrane, laisse passer l’eau. Voyons ce qui se passe si on ajoute du sel.",
+      "hint": "Compare la concentration des solutés qui ne traversent pas la membrane.",
+      "cue": "Suis les perles bleues. Elles représentent l’eau en mouvement.",
+      "why": "Dans un milieu hypotonique, l’eau entre. La cellule gonfle et peut éclater. Dans le milieu hypertonique, elle perd de l’eau.",
+      "steps": [
+        {
+          "prompt": "Choisis le tube qui fait gonfler l’hématie.",
+          "choices": [
+            "3 g/L",
+            "8 g/L",
+            "12 g/L"
+          ],
+          "correct": 0,
+          "results": [
+            "Entrée nette d’eau. Risque de lyse.",
+            "Volume voisin du départ dans ce modèle.",
+            "Sortie nette d’eau. Le contour se plisse."
+          ]
+        },
+        {
+          "prompt": "Inverse le flux avec le tube le plus concentré.",
+          "choices": [
+            "3 g/L",
+            "8 g/L",
+            "12 g/L"
+          ],
+          "correct": 2,
+          "results": [
+            "La cellule gonfle encore.",
+            "Flux net faible dans le modèle.",
+            "L’hématie se crénèle."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Quel milieu fait gonfler une hématie ?",
+        "choices": [
+          "Hypotonique",
+          "Hypertonique",
+          "Isotonique"
+        ],
+        "correct": 0,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Le volume reste stable. Que peut-il se passer ?",
+        "choices": [
+          "Plus aucun échange",
+          "Flux d’eau équilibrés",
+          "Sortie nette d’eau"
+        ],
+        "correct": 1,
+        "results": [
+          "Deux flux opposés égaux donnent un bilan nul."
+        ]
+      },
+      "basics": "Une hématie est un globule rouge. L’eau traverse sa membrane. La concentration indique la masse de sel par litre de solution. À 3 g/L, il y a 3 g de sel dans un litre.",
+      "example": "La concentration indique combien de substance est dissoute dans un volume donné. À 3 g/L, un litre de solution contient 3 grammes de sel. À 12 g/L, il en contient quatre fois plus."
+    },
+    {
+      "inquiry": {
+        "foundation": "La paroi est rigide. La membrane borde le contenu vivant. La vacuole est une poche de liquide.",
+        "question": "Oignon, au départ sans turgescence. Pression osmotique du suc divisée par celle du bain = 0,6. Le sucre reste dehors. Quelle évolution ?",
+        "options": [
+          "La paroi fond",
+          "La vacuole grossit",
+          "Le contenu se rétracte"
+        ],
+        "key": 2,
+        "reason": "Un rapport inférieur à 1 indique un bain plus concentré. L’eau sort, la vacuole diminue et la membrane peut se décoller de la paroi.",
+        "explain": "Explique le flétrissement et sa réversibilité possible."
+      },
+      "title": "Paroi et vacuole",
+      "goal": "Provoquer puis inverser une plasmolyse.",
+      "intro": "Dans cette cellule d’oignon, la vacuole est une grande poche remplie de liquide. Tout autour, la paroi forme un cadre rigide. Que va faire la poche, à ton avis ?",
+      "hint": "Quel milieu attire l’eau vers l’extérieur ?",
+      "cue": "Regarde l’espace qui apparaît entre le cadre vert et le contenu de la cellule.",
+      "why": "La paroi conserve sa forme. Le protoplaste se rétracte. Une cellule encore viable peut redevenir turgescente en milieu dilué.",
+      "steps": [
+        {
+          "prompt": "Provoque la plasmolyse dans ce modèle.",
+          "choices": [
+            "50 g/L",
+            "100 g/L",
+            "200 g/L"
+          ],
+          "correct": 2,
+          "results": [
+            "La vacuole grossit.",
+            "Peu de variation ici.",
+            "L’eau sort. La membrane se décolle."
+          ]
+        },
+        {
+          "prompt": "Rétablis la turgescence de la cellule viable.",
+          "choices": [
+            "50 g/L",
+            "100 g/L",
+            "200 g/L"
+          ],
+          "correct": 0,
+          "results": [
+            "L’eau entre. La vacuole reprend du volume.",
+            "Le volume reste intermédiaire.",
+            "La cellule reste plasmolysée."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Que devient la paroi pendant la plasmolyse ?",
+        "choices": [
+          "Elle disparaît",
+          "Elle reste en place",
+          "Elle se rétracte"
+        ],
+        "correct": 1,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Que voit-on en milieu dilué après plasmolyse réversible ?",
+        "choices": [
+          "Vacuole plus grande",
+          "Paroi dissoute",
+          "Vacuole plus petite"
+        ],
+        "correct": 0,
+        "results": [
+          "La déplasmolyse résulte de la rentrée d’eau."
+        ]
+      },
+      "basics": "La vacuole contient de l’eau et des substances dissoutes. La paroi rigide entoure la cellule. La membrane, plus souple, peut s’en décoller.",
+      "example": "Imagine une poche d’eau dans une boîte. Quand la poche perd de l’eau, elle occupe moins de place, mais la boîte garde sa forme."
+    },
+    {
+      "inquiry": {
+        "foundation": "Une membrane est une double couche de lipides. Un ion est chargé. Un canal est un passage sélectif.",
+        "question": "Des ions suivent leur gradient électrochimique. Le seul canal adapté se ferme. Que devient leur passage ?",
+        "options": [
+          "Il diminue",
+          "Il s’accélère",
+          "Il devient une phagocytose"
+        ],
+        "key": 0,
+        "reason": "La charge gêne la traversée du cœur lipidique. Un gradient favorable ne crée aucun passage.",
+        "explain": "Compare le trajet de O₂ à celui de Na+."
+      },
+      "title": "Membrane sélective",
+      "goal": "Choisir entre canal et transport vésiculaire.",
+      "intro": "Imagine la membrane comme une frontière. Certaines particules passent par de minuscules portes, les canaux. Comment ferait une particule trop grosse pour entrer ?",
+      "hint": "La particule tient-elle dans le canal ?",
+      "cue": "Suis le contour doré de la vésicule et le sens du déplacement.",
+      "why": "La phagocytose englobe une grosse particule. La pinocytose capte du liquide. Par exocytose, une vésicule fusionne avec la membrane et libère son contenu.",
+      "steps": [
+        {
+          "prompt": "Fais entrer une grosse particule.",
+          "choices": [
+            "Canal ionique",
+            "Phagocytose",
+            "Exocytose"
+          ],
+          "correct": 1,
+          "results": [
+            "La particule est trop grosse.",
+            "La vésicule entre dans la cellule.",
+            "La sécrétion se dirige vers l’extérieur."
+          ]
+        },
+        {
+          "prompt": "Libère une sécrétion vers l’extérieur.",
+          "choices": [
+            "Canal ionique",
+            "Phagocytose",
+            "Exocytose"
+          ],
+          "correct": 2,
+          "results": [
+            "Ce canal est sélectif.",
+            "La membrane englobe une particule.",
+            "La vésicule fusionne et libère son contenu."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Quelle voie internalise des gouttes de liquide ?",
+        "choices": [
+          "Pinocytose",
+          "Exocytose",
+          "Pompe à ions"
+        ],
+        "correct": 0,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Une vésicule libère une hormone. Comment ?",
+        "choices": [
+          "Osmose",
+          "Phagocytose",
+          "Exocytose"
+        ],
+        "correct": 2,
+        "results": [
+          "L’exocytose sert aussi à sécréter des produits utiles."
+        ]
+      },
+      "basics": "Un ion est une particule chargée. Un canal est un passage sélectif dans la membrane. Une vésicule est une petite poche entourée de membrane.",
+      "example": "Une petite particule peut franchir un canal adapté. Pour englober une grosse particule, la cellule déforme sa membrane autour d’elle."
+    },
+    {
+      "inquiry": {
+        "foundation": "Une membrane sépare un réservoir sucré d’un bain d’eau. La colonne indique les variations de niveau.",
+        "question": "La colonne monte puis redescend. Du glucose apparaît dans le bain. Quelle hypothèse convient ?",
+        "options": [
+          "Eau bloquée",
+          "Glucose diffusible",
+          "Glucose retenu"
+        ],
+        "key": 1,
+        "reason": "Le glucose diffuse vers le bain. L’écart osmotique s’atténue, la pression de la colonne favorise le retour de l’eau.",
+        "explain": "Pourquoi une montée transitoire ne prouve-t-elle pas une rétention durable ?"
+      },
+      "title": "Osmomètre de Dutrochet",
+      "goal": "Relier la hauteur du liquide à la perméabilité.",
+      "intro": "Voici un osmomètre. Une membrane sépare l’eau pure d’une solution sucrée. Si de l’eau entre dans le tube, le niveau monte. Suis bien le bleu.",
+      "hint": "Quelle substance peut traverser la membrane ?",
+      "cue": "Suis le niveau bleu. Observe aussi la dispersion du glucose en jaune.",
+      "why": "Si le glucose reste piégé, la pression de la colonne finit par équilibrer l’effet osmotique. S’il diffuse, le gradient diminue et la montée peut être transitoire.",
+      "steps": [
+        {
+          "prompt": "Obtiens une montée durable du liquide.",
+          "choices": [
+            "Tout passe",
+            "Eau seule",
+            "Sans membrane"
+          ],
+          "correct": 1,
+          "results": [
+            "Montée puis baisse. Le glucose diffuse.",
+            "La pression compense le flux osmotique.",
+            "Le glucose se disperse librement."
+          ]
+        },
+        {
+          "prompt": "Autorise la dialyse du glucose.",
+          "choices": [
+            "Tout passe",
+            "Eau seule",
+            "Sans membrane"
+          ],
+          "correct": 0,
+          "results": [
+            "Le glucose diffuse à travers la membrane.",
+            "Le soluté reste dans le tube.",
+            "Diffusion libre, sans dialyse."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "La montée du niveau exige-t-elle une pompe ?",
+        "choices": [
+          "Oui, toujours",
+          "Non, l’osmose suffit",
+          "Oui, sans eau"
+        ],
+        "correct": 1,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Quel dispositif permet la dialyse ?",
+        "choices": [
+          "Paroi étanche",
+          "Aucune membrane",
+          "Membrane perméable au soluté"
+        ],
+        "correct": 2,
+        "results": [
+          "Un petit soluté diffuse selon son gradient à travers une membrane perméable."
+        ]
+      },
+      "basics": "L’osmose est un déplacement net d’eau à travers une membrane sélective. Ici, la solution glucosée contient du sucre dissous.",
+      "example": "Marque le niveau de départ sur le tube. Si le niveau monte, plus d’eau est entrée qu’il n’en est sorti. Le sucre est représenté en jaune."
+    },
+    {
+      "inquiry": {
+        "foundation": "L’ATP fournit de l’énergie. Une pompe déplace des ions contre leur gradient électrochimique.",
+        "question": "Pour 4 cycles complets de la pompe Na+/K+, quel bilan pour la cellule ?",
+        "options": [
+          "12 Na+ entrent",
+          "8 Na+ sortent",
+          "12 Na+ sortent"
+        ],
+        "key": 2,
+        "reason": "Chaque cycle consomme un ATP, expulse trois Na+ et fait entrer deux K+. Multiplie chaque nombre par quatre.",
+        "explain": "Explique pourquoi un canal ne remplace pas cette pompe."
+      },
+      "title": "Pompe sodium-potassium",
+      "goal": "Tester le rôle de l’ATP et compter les ions.",
+      "intro": "Un ion, c’est une particule chargée. Ici, le sodium est doré et le potassium violet. Une pompe les déplace à travers la membrane. D’où vient son énergie ?",
+      "hint": "Que devient le transport contre gradient quand l’énergie manque ?",
+      "cue": "Compte séparément les perles dorées qui sortent et les violettes qui entrent.",
+      "why": "Par cycle, la pompe utilise un A T P. Elle expulse trois ions sodium et fait entrer deux ions potassium, contre leurs gradients électrochimiques.",
+      "steps": [
+        {
+          "prompt": "Interromps la pompe sans ouvrir de canal.",
+          "choices": [
+            "1 ATP",
+            "Sans ATP",
+            "Canal passif"
+          ],
+          "correct": 1,
+          "results": [
+            "Un cycle est alimenté.",
+            "Pompe arrêtée. Les gradients persistent.",
+            "Un ion diffuse selon son gradient."
+          ]
+        },
+        {
+          "prompt": "Alimente un cycle de la pompe.",
+          "choices": [
+            "1 ATP",
+            "Sans ATP",
+            "Canal passif"
+          ],
+          "correct": 0,
+          "results": [
+            "3 Na+ sortent, 2 K+ entrent. ATP devient ADP + Pi.",
+            "Pas de cycle actif.",
+            "Le canal ne fournit pas d’énergie."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Quel bilan correspond à un cycle ?",
+        "choices": [
+          "2 Na+ sortent, 3 K+ entrent",
+          "3 Na+ entrent, 2 K+ sortent",
+          "3 Na+ sortent, 2 K+ entrent"
+        ],
+        "correct": 2,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Sans ATP, quel flux peut se poursuivre ?",
+        "choices": [
+          "Diffusion par un canal",
+          "Pompage actif continu",
+          "Aucun mouvement"
+        ],
+        "correct": 0,
+        "results": [
+          "Les gradients persistent un temps et peuvent entraîner un flux passif."
+        ]
+      },
+      "basics": "Un gradient est une différence entre deux endroits. La pompe est une protéine qui utilise l’énergie de l’ATP pour transporter des ions.",
+      "example": "Imagine que tu remontes une pente. La pompe aussi a besoin d’énergie pour déplacer les ions dans le sens opposé à leur déplacement spontané."
+    },
+    {
+      "inquiry": {
+        "foundation": "L’ADN porte un message. L’ARN est une copie complémentaire du brin matrice. Les extrémités 3′ et 5′ indiquent le sens.",
+        "question": "Matrice 3′ TGC 5′. Quel fragment d’ARN est produit ?",
+        "options": [
+          "5′ ACG 3′",
+          "5′ UGC 3′",
+          "5′ GCA 3′"
+        ],
+        "key": 0,
+        "reason": "Lis la matrice de 3′ vers 5′. À T, G et C correspondent A, C et G dans l’ARN.",
+        "explain": "Explique la différence entre copie du brin codant et complément de la matrice."
+      },
+      "title": "Transcription",
+      "goal": "Former un ARN complémentaire dans le sens 5' vers 3'.",
+      "intro": "L’A D N contient des instructions. Pour en utiliser une, la cellule en fait une copie sous forme d’A R N. Cette étape s’appelle la transcription.",
+      "hint": "Quelle base de l’ARN remplace la thymine ?",
+      "cue": "Lis le brin matrice de gauche à droite. Associe T à A, A à U, C à G et G à C.",
+      "why": "L’ARN obtenu commence par A U G, puis C C U, puis U A A. Après maturation, l’ARN messager peut sortir par un pore nucléaire.",
+      "steps": [
+        {
+          "prompt": "Matrice 3' TAC GGA ATT 5'  ·  Copie TAC.",
+          "choices": [
+            "UAC",
+            "AUG",
+            "ATG"
+          ],
+          "correct": 1,
+          "results": [
+            "Il faut compléter, pas recopier.",
+            "5' AUG",
+            "La thymine ne convient pas dans cet ARN."
+          ]
+        },
+        {
+          "prompt": "Allonge 5' AUG avec le complément de GGA.",
+          "choices": [
+            "CCU",
+            "GGA",
+            "CCA"
+          ],
+          "correct": 0,
+          "results": [
+            "5' AUG CCU",
+            "Complète chaque base de la matrice.",
+            "À A correspond U dans l’ARN."
+          ]
+        },
+        {
+          "prompt": "Termine avec le complément de ATT.",
+          "choices": [
+            "TAA",
+            "AUU",
+            "UAA"
+          ],
+          "correct": 2,
+          "results": [
+            "T appartient à l’ADN.",
+            "Le sens de complémentarité est inversé.",
+            "5' AUG CCU UAA 3'  ·  Export après maturation."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Quel triplet d’ARN correspond à la matrice 3' TAC 5' ?",
+        "choices": [
+          "5' UAC 3'",
+          "5' ATG 3'",
+          "5' AUG 3'"
+        ],
+        "correct": 2,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Quel ARN pour 3' TAC GGA ATT 5' ?",
+        "choices": [
+          "5' AUG CCU UAA 3'",
+          "5' ATG CCT TAA 3'",
+          "5' UAC GGA AUU 3'"
+        ],
+        "correct": 0,
+        "results": [
+          "La polymérase synthétise un ARN complémentaire et antiparallèle avec U."
+        ]
+      },
+      "basics": "L’ADN conserve les instructions. Un brin sert de modèle, ou matrice. L’ARN est la copie obtenue en associant des bases complémentaires.",
+      "example": "Pour copier la matrice TAC, associe T à A, A à U et C à G. Tu obtiens AUG. Les deux brins se lisent en sens opposés."
+    },
+    {
+      "inquiry": {
+        "foundation": "Le ribosome lit l’ARN messager par groupes de trois bases, les codons. Un peptide est une chaîne d’acides aminés.",
+        "question": "AUG CCU CCU UAA, lecture depuis AUG. Combien d’acides aminés avant libération ?",
+        "options": [
+          "Deux",
+          "Trois",
+          "Quatre"
+        ],
+        "key": 1,
+        "reason": "AUG donne une méthionine et chaque CCU une proline. UAA signale la fin sans ajouter d’acide aminé.",
+        "explain": "Explique pourquoi quatre codons peuvent donner trois acides aminés."
+      },
+      "title": "Traduction",
+      "goal": "Assembler le peptide puis libérer la chaîne.",
+      "intro": "Dans la cellule, le ribosome assemble les protéines. Il lit le message trois lettres à la fois. Chaque groupe de trois lettres est un codon.",
+      "hint": "Quel anticodon est complémentaire du codon affiché ?",
+      "cue": "Lis les anticodons de trois prime vers cinq prime. Cherche un signal de fin.",
+      "why": "A U G code la méthionine. C C U code la proline. Au codon stop, un facteur de terminaison libère la chaîne sans ajouter d’acide aminé.",
+      "steps": [
+        {
+          "prompt": "AUG au site P  ·  Anticodon lu de 3' vers 5'.",
+          "choices": [
+            "GGA · Pro",
+            "UAC · Met",
+            "Facteur stop"
+          ],
+          "correct": 1,
+          "results": [
+            "GGA reconnaît CCU.",
+            "Méthionine en place au site P.",
+            "AUG est un départ."
+          ]
+        },
+        {
+          "prompt": "CCU au site A  ·  Ajoute le deuxième acide aminé.",
+          "choices": [
+            "GGA · Pro",
+            "UAC · Met",
+            "Facteur stop"
+          ],
+          "correct": 0,
+          "results": [
+            "Liaison peptidique. Met puis Pro.",
+            "UAC reconnaît AUG.",
+            "CCU code un acide aminé."
+          ]
+        },
+        {
+          "prompt": "UAA au site A  ·  Termine la traduction.",
+          "choices": [
+            "GGA · Pro",
+            "UAC · Met",
+            "Facteur stop"
+          ],
+          "correct": 2,
+          "results": [
+            "Aucun ARNt chargé pour ce stop.",
+            "Aucun ARNt chargé pour ce stop.",
+            "Chaîne Met–Pro libérée."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Pourquoi UAA ne donne-t-il pas un troisième acide aminé ?",
+        "choices": [
+          "Signal stop",
+          "Codon absent",
+          "Début de lecture"
+        ],
+        "correct": 0,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Quel produit donne AUG CCU UAA ?",
+        "choices": [
+          "Met–Pro–Pro",
+          "Met–Pro",
+          "Pro–Met"
+        ],
+        "correct": 1,
+        "results": [
+          "Lecture dans le cadre indiqué. Le stop termine la traduction."
+        ]
+      },
+      "basics": "Un acide aminé est un élément de la protéine. Un ARN de transfert l’apporte au ribosome. Son anticodon reconnaît le codon du message.",
+      "example": "Pour le codon 5′ AUG 3′, cherche un anticodon 3′ UAC 5′. Les lettres se font face deux à deux."
+    },
+    {
+      "inquiry": {
+        "foundation": "Plusieurs codons peuvent désigner le même acide aminé. Une mutation change ici une seule base.",
+        "question": "GAA et GAG donnent Glu. UAG est un arrêt. Quelle substitution conserve Glu ?",
+        "options": [
+          "GAA → UAA",
+          "GAG → UAG",
+          "GAA → GAG"
+        ],
+        "key": 2,
+        "reason": "Compare les produits des codons. Un changement de base peut être synonyme, un arrêt prématuré raccourcit la chaîne.",
+        "explain": "Explique comment deux messages différents donnent le même peptide."
+      },
+      "title": "Code génétique",
+      "goal": "Tester l’effet du remplacement d’une base.",
+      "intro": "Comment la cellule sait-elle quel acide aminé ajouter ? Grâce au code génétique, qui associe des mots de trois lettres à des instructions. Changeons un mot.",
+      "hint": "Deux triplets différents peuvent-ils donner le même acide aminé ?",
+      "cue": "Compare les deux premières bases des codons de la proline.",
+      "why": "Le code standard compte soixante et un codons pour les acides aminés et trois stops. Plusieurs codons peuvent désigner la proline. Ce changement est silencieux ici.",
+      "steps": [
+        {
+          "prompt": "AUG CCU UAA  ·  Remplace CCU en conservant Pro.",
+          "choices": [
+            "CAU",
+            "UAA",
+            "CCC"
+          ],
+          "correct": 2,
+          "results": [
+            "CAU donne l’histidine.",
+            "Arrêt prématuré après Met.",
+            "CCC donne aussi la proline."
+          ]
+        },
+        {
+          "prompt": "Choisis maintenant un arrêt prématuré.",
+          "choices": [
+            "CAU",
+            "UAA",
+            "CCC"
+          ],
+          "correct": 1,
+          "results": [
+            "Met–His",
+            "Seule la méthionine est ajoutée.",
+            "Met–Pro comme au départ."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "CCU et CCG donnent Pro. Quel principe ?",
+        "choices": [
+          "Unicité du codon",
+          "Redondance",
+          "Décalage de lecture"
+        ],
+        "correct": 1,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Changer une base modifie-t-il toujours le peptide ?",
+        "choices": [
+          "Oui",
+          "Jamais",
+          "Cela dépend du codon"
+        ],
+        "correct": 2,
+        "results": [
+          "Une substitution peut être silencieuse, changer un acide aminé ou introduire un stop."
+        ]
+      },
+      "basics": "Un codon est une suite de trois bases de l’ARN messager. Il indique un acide aminé à ajouter ou la fin de l’assemblage.",
+      "example": "CCU et CCC désignent tous deux la proline. La dernière lettre change, mais la chaîne peut rester identique."
+    },
+    {
+      "inquiry": {
+        "foundation": "Un chromosome porte des gènes. Les homologues d’une paire portent les mêmes gènes aux mêmes endroits, avec des versions parfois différentes.",
+        "question": "Une cellule diploïde présente 2n = 10. Combien de paires d’homologues dans ce modèle après copie ?",
+        "options": [
+          "Cinq",
+          "Dix",
+          "Vingt"
+        ],
+        "key": 0,
+        "reason": "La réplication double les chromatides, le nombre de paires reste 10 divisé par 2.",
+        "explain": "Distingue une paire d’homologues des deux chromatides sœurs."
+      },
+      "title": "Chromosomes homologues",
+      "goal": "Assembler deux paires dans un modèle à 2n = 4.",
+      "intro": "Un chromosome porte des gènes. Deux chromosomes homologues portent les mêmes gènes aux mêmes endroits. L’un vient de la mère, l’autre du père. Retrouve les paires.",
+      "hint": "Combien de paires peux-tu former avec quatre chromosomes ?",
+      "cue": "Compare les longueurs et les positions des points dorés.",
+      "why": "Deux homologues forment une paire. Un chromosome répliqué porte deux chromatides sœurs. Chez l’humain, une cellule somatique typique possède quarante-six chromosomes et un gamète vingt-trois.",
+      "steps": [
+        {
+          "prompt": "Associe le grand chromosome à centromère médian.",
+          "choices": [
+            "Petit décentré",
+            "Grand médian",
+            "Une chromatide"
+          ],
+          "correct": 1,
+          "results": [
+            "Les tailles diffèrent.",
+            "Première paire classée.",
+            "Une chromatide n’est pas un homologue."
+          ]
+        },
+        {
+          "prompt": "Complète la paire courte à centromère décentré.",
+          "choices": [
+            "Petit décentré",
+            "Grand médian",
+            "Une chromatide"
+          ],
+          "correct": 0,
+          "results": [
+            "Deux paires. Quatre chromosomes répliqués.",
+            "Compare la longueur des bras.",
+            "Cherche un chromosome entier."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Combien de chromosomes dans un gamète humain typique ?",
+        "choices": [
+          "46",
+          "92",
+          "23"
+        ],
+        "correct": 2,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Après réplication de 2n = 4, avant séparation ?",
+        "choices": [
+          "8 chromosomes",
+          "4 chromosomes, 8 chromatides",
+          "2 chromosomes"
+        ],
+        "correct": 1,
+        "results": [
+          "Les chromatides sœurs sont encore associées. Le nombre de chromosomes reste quatre."
+        ]
+      },
+      "basics": "Un gène est une portion d’ADN. Les chromosomes homologues portent les mêmes gènes, avec parfois des versions différentes. Le centromère est la zone resserrée.",
+      "example": "Dans un modèle à quatre chromosomes, recherche deux grands et deux petits. Compare ensuite la position du centromère pour former les paires."
+    },
+    {
+      "inquiry": {
+        "foundation": "L’ADN associé à des protéines constitue la chromatine. Une chromatide contient une molécule d’ADN double brin.",
+        "question": "Six chromosomes à deux chromatides chacun. Combien de molécules d’ADN nucléaire ?",
+        "options": [
+          "Six",
+          "Douze",
+          "Vingt-quatre"
+        ],
+        "key": 1,
+        "reason": "Compte les chromatides, six fois deux. Les deux brins d’une double hélice forment ensemble une molécule.",
+        "explain": "Explique comment une longue molécule tient dans le noyau."
+      },
+      "title": "Du chromosome à l’ADN",
+      "goal": "Déplier la chromatine et retrouver la double hélice.",
+      "intro": "Comment un si long fil d’A D N tient-il dans un noyau minuscule ? Approche-toi du chromosome. Regarde comment le fil s’enroule autour des protéines.",
+      "hint": "Quelle structure relie le filament d’ADN aux protéines ?",
+      "cue": "Suis le filament turquoise qui s’enroule autour des protéines dorées.",
+      "why": "La chromatine associe ADN et protéines. L’ADN s’enroule autour des histones pour former les nucléosomes. Une chromatide contient une molécule d’ADN.",
+      "steps": [
+        {
+          "prompt": "Isole la moitié du chromosome répliqué.",
+          "choices": [
+            "Chromatine",
+            "Chromatide",
+            "ADN"
+          ],
+          "correct": 1,
+          "results": [
+            "Échelle plus fine.",
+            "Une chromatide isolée.",
+            "Le filament moléculaire est beaucoup plus fin."
+          ]
+        },
+        {
+          "prompt": "Déplie la chromatide en fibre.",
+          "choices": [
+            "Chromatine",
+            "Chromatide",
+            "ADN"
+          ],
+          "correct": 0,
+          "results": [
+            "Des nucléosomes jalonnent le filament.",
+            "Même niveau.",
+            "Reviens à la fibre organisée."
+          ]
+        },
+        {
+          "prompt": "Déroule l’ADN du nucléosome.",
+          "choices": [
+            "Chromatine",
+            "Chromatide",
+            "ADN"
+          ],
+          "correct": 2,
+          "results": [
+            "La fibre reste enroulée.",
+            "Retour à la structure condensée.",
+            "Double hélice. Diamètre de l’ordre de 2 nm."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Quel rôle jouent les histones ?",
+        "choices": [
+          "Organiser l’ADN",
+          "Traduire les codons",
+          "Pomper du sodium"
+        ],
+        "correct": 0,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Combien de molécules d’ADN par chromatide ?",
+        "choices": [
+          "Deux",
+          "Une",
+          "Quatre"
+        ],
+        "correct": 1,
+        "results": [
+          "Chaque chromatide comporte une double hélice continue associée à des protéines."
+        ]
+      },
+      "basics": "L’ADN est une longue molécule qui porte l’information génétique. Avec les protéines qui l’organisent, il forme la chromatine.",
+      "example": "Pense à un fil sur plusieurs bobines. Ici le fil est l’ADN et les bobines sont des groupes de protéines appelées histones."
+    },
+    {
+      "inquiry": {
+        "foundation": "Le fuseau déplace les chromosomes. Les chromatides sœurs sont les copies réunies avant leur séparation.",
+        "question": "Image inconnue. Deux groupes identiques migrent vers des pôles opposés, sans noyaux reformés. Quelle phase ?",
+        "options": [
+          "Prophase",
+          "Métaphase",
+          "Anaphase"
+        ],
+        "key": 2,
+        "reason": "L’alignement central précède la migration. La reformation des noyaux lui succède.",
+        "explain": "Relie la séparation des sœurs à la conservation du nombre de chromosomes."
+      },
+      "title": "Mitose animale",
+      "goal": "Ordonner les phases et répartir les chromatides.",
+      "intro": "Avant de se diviser, la cellule copie son A D N. La mitose va répartir les copies entre deux noyaux. Regarde les chromosomes se déplacer.",
+      "hint": "À quel moment les chromosomes sont-ils tous alignés ?",
+      "cue": "Suis les deux moitiés de chaque chromosome vers les pôles opposés.",
+      "why": "Après la métaphase, les chromatides se séparent en anaphase. Les noyaux se reforment en télophase. Un sillon partage le cytoplasme.",
+      "steps": [
+        {
+          "prompt": "Après la prophase, aligne les quatre chromosomes.",
+          "choices": [
+            "Anaphase",
+            "Télophase",
+            "Métaphase"
+          ],
+          "correct": 2,
+          "results": [
+            "La séparation est prématurée.",
+            "Il manque l’alignement et la séparation.",
+            "Chromosomes sur le plan équatorial."
+          ]
+        },
+        {
+          "prompt": "Sépare les chromatides sœurs.",
+          "choices": [
+            "Anaphase",
+            "Télophase",
+            "Métaphase"
+          ],
+          "correct": 0,
+          "results": [
+            "Quatre chromosomes vers chaque pôle.",
+            "Les noyaux se reforment après la séparation.",
+            "Les sœurs sont encore réunies."
+          ]
+        },
+        {
+          "prompt": "Reforme les noyaux puis observe la cytocinèse.",
+          "choices": [
+            "Anaphase",
+            "Télophase",
+            "Métaphase"
+          ],
+          "correct": 1,
+          "results": [
+            "Les chromosomes migrent encore.",
+            "Deux filles à 2n = 4 après le sillon.",
+            "Les chromosomes restent au centre."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Quand les chromatides sœurs se séparent-elles ?",
+        "choices": [
+          "Prophase",
+          "Anaphase",
+          "Télophase"
+        ],
+        "correct": 1,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Quel ordre suit la mitose ?",
+        "choices": [
+          "P – A – M – T",
+          "M – P – T – A",
+          "P – M – A – T"
+        ],
+        "correct": 2,
+        "results": [
+          "Prophase, métaphase, anaphase et télophase se succèdent."
+        ]
+      },
+      "basics": "Un chromosome copié comporte deux chromatides sœurs. La mitose sépare ces copies. Le cytoplasme se partage ensuite entre les cellules filles.",
+      "example": "Imagine deux jeux identiques de cartes. Il faut donner un exemplaire de chaque carte à chaque cellule fille. Suis les couleurs vers les deux pôles."
+    },
+    {
+      "inquiry": {
+        "foundation": "La cytocinèse partage le cytoplasme. Une cellule végétale possède une paroi rigide.",
+        "question": "Une cloison se forme du centre vers la périphérie. Quel mécanisme correspond à cette image ?",
+        "options": [
+          "Fusion de vésicules",
+          "Sillon qui se resserre",
+          "Réplication"
+        ],
+        "key": 0,
+        "reason": "Des vésicules fusionnent au centre pour former la plaque cellulaire. Un sillon animal progresse depuis le bord.",
+        "explain": "Explique pourquoi le sens de progression aide à reconnaître le type cellulaire."
+      },
+      "title": "Mitose végétale",
+      "goal": "Comparer deux modes de cytocinèse.",
+      "intro": "Une cellule végétale est entourée d’une paroi rigide. Quand elle se divise, comment séparer les deux nouvelles cellules ? Observe bien le centre.",
+      "hint": "Une paroi rigide peut-elle se pincer comme une membrane animale ?",
+      "cue": "Observe si la séparation part du centre ou des bords.",
+      "why": "Le phragmoplaste guide la formation de la plaque cellulaire. Elle progresse du centre vers la périphérie. Chez l’animal, un sillon se creuse depuis les bords.",
+      "steps": [
+        {
+          "prompt": "Montre d’abord la séparation animale.",
+          "choices": [
+            "Plaque",
+            "Sillon",
+            "Fuseau seul"
+          ],
+          "correct": 1,
+          "results": [
+            "Cette plaque caractérise la plante.",
+            "Le sillon se resserre vers le centre.",
+            "Le fuseau répartit les chromosomes."
+          ]
+        },
+        {
+          "prompt": "Construis la séparation de la cellule végétale.",
+          "choices": [
+            "Plaque",
+            "Sillon",
+            "Fuseau seul"
+          ],
+          "correct": 0,
+          "results": [
+            "La plaque rejoint la paroi.",
+            "La paroi rigide ne se pince pas.",
+            "La cytocinèse reste à faire."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Quelle structure s’étend dans la cellule végétale ?",
+        "choices": [
+          "Un sillon",
+          "Un aster",
+          "Une plaque"
+        ],
+        "correct": 2,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Quel processus est commun aux deux mitoses ?",
+        "choices": [
+          "Séparation des sœurs",
+          "Paroi pincée",
+          "Plaque centrale"
+        ],
+        "correct": 0,
+        "results": [
+          "La répartition nucléaire est comparable malgré des cytocinèses différentes."
+        ]
+      },
+      "basics": "Le cytoplasme est le contenu cellulaire en dehors du noyau. La paroi rigide se trouve autour de la membrane de la cellule végétale.",
+      "example": "Une cellule animale peut se resserrer comme une bourse. Dans une cellule végétale, des vésicules s’assemblent au milieu pour former une cloison."
+    },
+    {
+      "inquiry": {
+        "foundation": "G1 précède la copie de l’ADN en phase S. G2 précède la mitose. On mesure ici l’ADN nucléaire.",
+        "question": "Une cellule contient 6 pg en G1. Après S puis une mitose normale, quelle masse par cellule fille en G1 ?",
+        "options": [
+          "3 pg",
+          "6 pg",
+          "12 pg"
+        ],
+        "key": 1,
+        "reason": "Le tracé passe de 6 à 12 pg. Le partage répartit les 12 pg entre deux cellules.",
+        "explain": "Décris la courbe en précisant toujours ce que tu comptes."
+      },
+      "title": "Cycle et quantité d’ADN",
+      "goal": "Relier le graphique de Q à 2Q aux phases du cycle.",
+      "intro": "Le cycle cellulaire, c’est la suite des étapes entre deux divisions. Sur la courbe, la hauteur indique la quantité d’A D N dans une cellule. Suis son évolution.",
+      "hint": "Pendant quelle phase l’ADN est-il copié ?",
+      "cue": "Repère la portion ascendante de la courbe, avant le plateau.",
+      "why": "La quantité double en phase S. Elle reste à deux Q en G deux et dans la cellule entière en anaphase. Après le partage, chaque fille reçoit Q.",
+      "steps": [
+        {
+          "prompt": "Après G1, déclenche la réplication.",
+          "choices": [
+            "G2",
+            "Phase S",
+            "Division"
+          ],
+          "correct": 1,
+          "results": [
+            "G2 suit la copie.",
+            "La quantité passe de Q à 2Q.",
+            "Il faut d’abord copier l’ADN."
+          ]
+        },
+        {
+          "prompt": "Place le plateau avant la mitose.",
+          "choices": [
+            "G2",
+            "Phase S",
+            "Division"
+          ],
+          "correct": 0,
+          "results": [
+            "G2 conserve 2Q.",
+            "La copie a déjà eu lieu.",
+            "La division vient après G2."
+          ]
+        },
+        {
+          "prompt": "Répartis l’ADN entre les deux filles.",
+          "choices": [
+            "G2",
+            "Phase S",
+            "Division"
+          ],
+          "correct": 2,
+          "results": [
+            "Pas encore de partage.",
+            "Pas de nouvelle copie.",
+            "Chaque fille reçoit Q."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Quand la quantité d’ADN double-t-elle ?",
+        "choices": [
+          "Phase S",
+          "G1",
+          "Télophase"
+        ],
+        "correct": 0,
+        "results": []
+      },
+      "exam": {
+        "prompt": "En anaphase, combien d’ADN dans la cellule entière ?",
+        "choices": [
+          "Q",
+          "2Q",
+          "4Q"
+        ],
+        "correct": 1,
+        "results": [
+          "Chaque pôle reçoit Q mais le cytoplasme n’est pas encore partagé."
+        ]
+      },
+      "basics": "Le cycle comprend une phase de croissance, la copie de l’ADN, la préparation et la division. Q désigne la quantité initiale d’ADN par cellule.",
+      "example": "Si Q vaut 5 unités, après la copie la cellule en contient 10. Après une division normale, chacune des deux cellules en reçoit 5."
+    },
+    {
+      "inquiry": {
+        "foundation": "Un point de contrôle peut retarder une transition. Le fuseau doit relier correctement les chromosomes aux pôles.",
+        "question": "La séparation commence malgré un chromosome non attaché. Quel risque direct ?",
+        "options": [
+          "Deux copies parfaites garanties",
+          "Perte de toute la membrane",
+          "Répartition inégale"
+        ],
+        "key": 2,
+        "reason": "Un chromosome mal attaché peut manquer dans une cellule fille. Une erreur isolée ne suffit pas à diagnostiquer un cancer.",
+        "explain": "Explique pourquoi retarder la séparation peut protéger les cellules filles."
+      },
+      "title": "Contrôle de la division",
+      "goal": "Comparer arrêt, réparation et perte de contrôle.",
+      "intro": "Quand une cellule se divise, elle transmet son A D N. Mais que se passe-t-il si cet A D N est abîmé ? Découvrons le rôle des points de contrôle.",
+      "hint": "Que risque le tissu si une cellule endommagée poursuit sa division ?",
+      "cue": "Observe la cellule orange. Compare son devenir avec et sans contrôle.",
+      "why": "Les cyclines et les kinases participent à la régulation du cycle. Les contrôles limitent la transmission d’anomalies. La division régulée permet croissance et réparation.",
+      "steps": [
+        {
+          "prompt": "En G1, arrête la cellule dont l’ADN est endommagé.",
+          "choices": [
+            "Ignorer",
+            "Attendre",
+            "Réparer"
+          ],
+          "correct": 1,
+          "results": [
+            "L’anomalie risque d’être transmise.",
+            "Le cycle est suspendu.",
+            "La réparation permet une reprise si le contrôle est satisfait."
+          ]
+        },
+        {
+          "prompt": "En G2, corrige une réplication inachevée.",
+          "choices": [
+            "Ignorer",
+            "Attendre",
+            "Réparer"
+          ],
+          "correct": 2,
+          "results": [
+            "Une copie incomplète serait transmise.",
+            "Le contrôle reste actif.",
+            "Copie achevée. La division peut reprendre."
+          ]
+        },
+        {
+          "prompt": "En M, compare avec la perte du contrôle du fuseau.",
+          "choices": [
+            "Ignorer",
+            "Attendre",
+            "Réparer"
+          ],
+          "correct": 0,
+          "results": [
+            "La répartition risque d’être incorrecte.",
+            "Attente d’un attachement correct.",
+            "Le fuseau peut répartir les chromosomes."
+          ]
+        }
+      ],
+      "quiz": {
+        "prompt": "Pourquoi contrôler le cycle ?",
+        "choices": [
+          "Doubler la vitesse",
+          "Limiter les anomalies",
+          "Empêcher toute division"
+        ],
+        "correct": 1,
+        "results": []
+      },
+      "exam": {
+        "prompt": "Un chromosome reste mal fixé au fuseau. Quelle réponse ?",
+        "choices": [
+          "Copier encore l’ADN",
+          "Séparer aussitôt",
+          "Retarder l’anaphase"
+        ],
+        "correct": 2,
+        "results": [
+          "Le contrôle du fuseau retarde la séparation jusqu’à un attachement correct."
+        ]
+      },
+      "basics": "Un tissu est un ensemble organisé de cellules. Un point de contrôle est une étape où la progression du cycle peut être suspendue.",
+      "example": "Quand une cellule porte une anomalie, une pause peut laisser le temps de la réparer. Observe ce qui arrive à la cellule orange si elle poursuit sa division."
+    }
+  ]
+}

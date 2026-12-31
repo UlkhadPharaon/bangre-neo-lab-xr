@@ -1,0 +1,5 @@
+{
+  "name": "NeoXR.Diagnostics",
+  "rootNamespace": "NeoXR.Diagnostics",
+  "references": ["NeoXR.Tracking", "Unity.XR.ARFoundation", "Unity.XR.ARSubsystems", "UnityEngine.UI", "Unity.InferenceEngine", "Unity.Collections", "Unity.InputSystem", "Unity.Burst", "Unity.XR.CoreUtils", "Unity.RenderPipelines.Universal.Runtime"]
+}

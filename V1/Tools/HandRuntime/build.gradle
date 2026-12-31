@@ -1,0 +1,15 @@
+repositories { mavenCentral() }
+configurations { runtimeAar }
+dependencies { runtimeAar 'com.microsoft.onnxruntime:onnxruntime-android:1.22.0@aar' }
+tasks.register('prepareRuntime', Copy) {
+ from {
+   def aar = configurations.runtimeAar.singleFile
+   def digest = java.security.MessageDigest.getInstance("SHA-256").digest(aar.bytes).encodeHex().toString()
+   if (digest != "04a4617a9c797cf49225595e45b5546081cb34c86ac817581141577d3b7dbfe2") {
+     throw new GradleException("Unexpected ONNX Runtime Android artifact")
+   }
+   zipTree(aar)
+ }
+ include 'headers/**','jni/arm64-v8a/libonnxruntime.so','**/LICENSE*','**/ThirdPartyNotices*'
+ into layout.buildDirectory
+}
