@@ -18,7 +18,7 @@ La difficulté, c’est que la même caméra arrière doit voir la pièce pour r
 2. **Montrez la prise.** Présentez la paume à 30–45 cm de la caméra arrière, pointez la cible et pincez. En cas de perte du suivi, écartez la main pour laisser la caméra retrouver ses repères.
 3. **Faites verser le public.** Dans **Chimie en couleurs**, attendez **À mon tour**. Pincez le tube, levez-le vers la droite et tournez le poignet. Observez la couleur du mélange. Pour montrer un geste à deux mains, choisissez **Explorer** en biologie et écartez les mains en maintenant les deux pinces.
 
-[Voir le versement sur téléphone · 1 min 55 s](media/chemistry.mp4) · [Code du suivi des mains](../Discovery/Assets/NeoXR/Diagnostics/SpatialHands.cs)
+[Voir le versement sur téléphone · 30 s](media/chemistry.mp4) · [Code du suivi des mains](../Discovery/Assets/NeoXR/Diagnostics/SpatialHands.cs)
 
 ![Le laboratoire au coucher du soleil](media/courtyard.jpg)
 

@@ -26,7 +26,7 @@ Select either phone recording to open the silent MP4. Both demos use French cont
 
 | [![A tracked hand reaches for a test tube in the osmosis lesson](docs/media/osmosis.jpg)](docs/media/osmosis.mp4) | [![A pinch positions a test tube over the indicator](docs/media/chemistry.jpg)](docs/media/chemistry.mp4) |
 | :--- | :--- |
-| **[V1 · Osmosis · 2:21](docs/media/osmosis.mp4)** — Watch the learner select a solution, move a tube and see the cell change shape. | **[Discovery · Chemistry · 1:55](docs/media/chemistry.mp4)** — Watch the hand overlay, tracking recovery and colour change as liquid enters the beaker. |
+| **[V1 · Osmosis · 2:21](docs/media/osmosis.mp4)** — Watch the learner select a solution, move a tube and see the cell change shape. | **[Discovery · Chemistry · 0:30](docs/media/chemistry.mp4)** — Watch the hand overlay, tracking recovery and colour change as liquid enters the beaker. |
 
 ![The virtual lab with a microscope, DNA helix, test tubes and instructor](docs/media/courtyard.jpg)
 
